@@ -3,7 +3,7 @@
 
   <!-- Build -->
   <remove-project name="platform/build_repo" />
-  <project path="build/make" name="oplus-8650-clo/android_build" remote="aospa" >
+  <project path="build/make" name="aospa-f/aospa_build_make" remote="aospa" >
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -16,6 +16,8 @@
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
+  <remove-project name="platform/build/release" />
+  <project path="build/release" name="aospa-f/aospa_build_release" remote="aospa" />
 
   <!-- Bootable -->
   <remove-project name="platform/bootable/recovery" />
@@ -53,7 +55,7 @@
   <remove-project name="platform/frameworks/av" />
   <project path="frameworks/av" name="aospa-f/aospa_frameworks_av" remote="aospa" />
   <remove-project name="platform/frameworks/base" />
-  <project path="frameworks/base" name="aospa-f/aospa_frameworks_base" remote="aospa" />
+  <project path="frameworks/base" name="aospa-f/aospa_frameworks_base" remote="aospa" revision="stock-qs" />
   <remove-project name="platform/frameworks/native" />
   <project path="frameworks/native" name="aospa-f/aospa_frameworks_native" remote="aospa" />
   <remove-project name="platform/frameworks/opt/telephony" />
@@ -135,7 +137,7 @@
   <remove-project name="platform/system/bpf" />
   <project path="system/bpf" name="AOSPA/android_system_bpf" remote="aospa" />
   <remove-project name="platform/system/core" />
-  <project path="system/core" name="oplus-8650-clo/android_system_core" remote="aospa" />
+  <project path="system/core" name="aospa-f/aospa_system_core" remote="aospa" />
   <remove-project name="platform/system/fs/fs_mgr" />
   <project path="system/fs/fs_mgr" name="aospa-f/aospa_system_fs_fs_mgr" remote="aospa" />
   <remove-project name="platform/system/sepolicy" />
